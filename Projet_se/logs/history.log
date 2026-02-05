@@ -1,0 +1,23 @@
+2025-05-20-15-04-39 : abdelbarie : INFO : Created environment structure for python
+2025-05-20-15-04-39 : abdelbarie : INFO : Created Python environment
+2025-05-20-15-06-37 : abdelbarie : INFO : Created environment structure for java
+2025-05-20-15-06-37 : abdelbarie : INFO : Created Java environment
+2025-05-20-15-06-41 : abdelbarie : INFO : Created environment structure for node
+2025-05-20-15-06-41 : abdelbarie : INFO : Created Node.js environment
+2025-05-20-15-06-50 : abdelbarie : INFO : Created environment structure for python
+2025-05-20-15-06-50 : abdelbarie : INFO : Created Python environment
+2025-05-20-15-07-51 : abdelbarie : INFO : Loaded environment python
+2025-05-20-15-09-06 : abdelbarie : INFO : Loading environment python...
+2025-05-20-15-09-41 : abdelbarie : INFO : Exited environment python
+2025-05-20-15-10-06 : abdelbarie : INFO : Created environment structure for python
+2025-05-20-15-10-06 : abdelbarie : INFO : Created Python environment
+2025-05-20-15-10-13 : abdelbarie : INFO : Created environment structure for java
+2025-05-20-15-10-13 : abdelbarie : INFO : Created Java environment
+2025-05-20-15-10-16 : abdelbarie : INFO : Created environment structure for node
+2025-05-20-15-10-16 : abdelbarie : INFO : Created Node.js environment
+2025-05-20-15-10-21 : abdelbarie : INFO : Loading environment java...
+2025-05-20-15-10-28 : abdelbarie : INFO : Exited environment java
+2025-05-20-15-10-57 : abdelbarie : INFO : Loading environment node...
+2025-05-20-15-16-32 : abdelbarie : INFO : Exited environment node
+2025-05-20-15-16-52 : abdelbarie : ERROR : Failed to load environment -s - not found
+2025-05-20-15-16-57 : abdelbarie : ERROR : Failed to load environment -S - not found
