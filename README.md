@@ -149,7 +149,7 @@ Ce projet est sous licence MIT - voir le fichier [LICENSE](LICENSE) pour plus de
 
 ## 👥 Auteurs
 
-- **[Votre Nom]** - *Travail initial* - [GitHub](https://github.com/votre-username)
+- **[Abdelali Saadali]** - *Travail initial* - [GitHub](https://github.com/AbdelaliSaadali)
 
 ## 🙏 Remerciements
 
